@@ -195,7 +195,7 @@ const Index = () => {
 
             <div className="mt-14 flex flex-wrap gap-6 text-sm font-mono text-muted-foreground">
               <span className="flex items-center gap-2"><MapPin className="h-4 w-4 text-primary" /> Tunis, Tunisie</span>
-              <span className="flex items-center gap-2"><GraduationCap className="h-4 w-4 text-primary" /> Master 1 — CESR</span>
+              <span className="flex items-center gap-2"><GraduationCap className="h-4 w-4 text-primary" /> Master 2 — CESR</span>
               <span className="flex items-center gap-2"><Languages className="h-4 w-4 text-primary" /> Français · Lingala</span>
             </div>
           </div>
@@ -230,7 +230,7 @@ const Index = () => {
             <ul className="space-y-4 font-mono text-sm">
               <li>
                 <div className="text-primary text-xs">EN COURS</div>
-                <div className="text-foreground">Master 1 — CESR</div>
+                <div className="text-foreground">Master 2 — CESR</div>
                 <div className="text-xs text-muted-foreground">Communication Embarquée & Sécurité des Réseaux</div>
               </li>
               <li className="pt-3 border-t border-border">
@@ -396,10 +396,10 @@ const Index = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
-              <a href="mailto:bitulu.beni@example.com"><Mail className="mr-2 h-4 w-4" /> bitulu.beni@example.com</a>
+              <a href="mailto:benbtl99@gmail.com"><Mail className="mr-2 h-4 w-4" /> benbtl99@gmail.com</a>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-border hover:border-primary/60 hover:bg-primary/5">
-              <a href="tel:+21600000000"><Phone className="mr-2 h-4 w-4" /> Téléphone</a>
+              <a href="tel:+21652321087"><Phone className="mr-2 h-4 w-4" /> +216 52 321 087</a>
             </Button>
           </div>
           <div className="mt-8 pt-8 border-t border-border font-mono text-xs text-muted-foreground">
