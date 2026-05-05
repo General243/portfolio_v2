@@ -173,8 +173,8 @@ const Index = () => {
           <div className="max-w-3xl animate-fade-in">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-primary/30 bg-primary/5 mb-6 font-mono text-xs">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse-glow" />
-              <span className="text-primary">DISPONIBLE</span>
-              <span className="text-muted-foreground">— stage en sécurité réseau</span>
+              <span className="text-primary">PORTFOLIO</span>
+              <span className="text-muted-foreground">— cybersécurité & réseau</span>
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] mb-6">
               Bitulu Beni<br />
@@ -210,31 +210,35 @@ const Index = () => {
               <div className="w-10 h-10 rounded-md bg-primary/10 border border-primary/30 flex items-center justify-center">
                 <Terminal className="h-5 w-5 text-primary" />
               </div>
-              <h3 className="font-semibold text-lg">Parcours & orientation</h3>
+              <h3 className="font-semibold text-lg">Parcours</h3>
             </div>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Étudiant en <span className="text-foreground font-medium">Master Communication Embarquée & Sécurité des Réseaux</span>, j'ai construit un socle solide en réseaux (TCP/IP, segmentation, routage) puis orienté ma trajectoire vers la cybersécurité opérationnelle : reconnaissance, analyse de trafic, détection de vulnérabilités et hardening système.
+              Titulaire d'une <span className="text-foreground font-medium">Licence en Business Intelligence</span>, j'ai d'abord développé une expertise data (Power BI, modélisation, reporting) avant de poursuivre en <span className="text-foreground font-medium">Master Communication Embarquée & Sécurité des Réseaux</span>.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Je complète cette expertise par un profil développeur (Django, MERN) qui me permet de <span className="text-foreground font-medium">construire mes propres outils de sécurité</span> — du scanner au tableau de bord SOC.
+              J'ai depuis orienté ma trajectoire vers la cybersécurité opérationnelle : reconnaissance, analyse de trafic, détection de vulnérabilités et hardening système. Mon profil développeur (Django, MERN) me permet aussi de <span className="text-foreground font-medium">construire mes propres outils de sécurité</span> — du scanner au tableau de bord SOC.
             </p>
           </div>
 
           <div className="card-glow rounded-lg p-6">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 rounded-md bg-primary/10 border border-primary/30 flex items-center justify-center">
-                <Target className="h-5 w-5 text-primary" />
+                <GraduationCap className="h-5 w-5 text-primary" />
               </div>
-              <h3 className="font-semibold text-lg">Objectif</h3>
+              <h3 className="font-semibold text-lg">Formation</h3>
             </div>
-            <p className="text-muted-foreground leading-relaxed">
-              Devenir <span className="text-primary font-medium">ingénieur sécurité réseau</span>. Court terme : décrocher un stage opérationnel pour confronter mes acquis à un environnement réel.
-            </p>
-            <div className="mt-6 pt-6 border-t border-border space-y-2 font-mono text-xs">
-              <div className="flex justify-between"><span className="text-muted-foreground">role</span><span className="text-primary">network_security</span></div>
-              <div className="flex justify-between"><span className="text-muted-foreground">level</span><span>junior</span></div>
-              <div className="flex justify-between"><span className="text-muted-foreground">status</span><span className="text-primary">open_to_work</span></div>
-            </div>
+            <ul className="space-y-4 font-mono text-sm">
+              <li>
+                <div className="text-primary text-xs">EN COURS</div>
+                <div className="text-foreground">Master 1 — CESR</div>
+                <div className="text-xs text-muted-foreground">Communication Embarquée & Sécurité des Réseaux</div>
+              </li>
+              <li className="pt-3 border-t border-border">
+                <div className="text-primary text-xs">OBTENUE</div>
+                <div className="text-foreground">Licence en Business Intelligence</div>
+                <div className="text-xs text-muted-foreground">Data, Power BI, modélisation</div>
+              </li>
+            </ul>
           </div>
         </div>
       </Section>
@@ -359,46 +363,22 @@ const Index = () => {
         </div>
       </Section>
 
-      {/* Looking for + Learning */}
-      <Section id="learning" label="04. roadmap" title="Ce que je cherche & ce que j'apprends">
-        <div className="grid md:grid-cols-2 gap-6">
-          <div className="card-glow rounded-lg p-7">
-            <div className="flex items-center gap-3 mb-4">
-              <Target className="h-5 w-5 text-primary" />
-              <h3 className="text-lg font-semibold">Ce que je cherche</h3>
-            </div>
-            <div className="font-mono text-sm space-y-3 mb-4">
-              <div className="flex items-start gap-3">
-                <span className="text-primary">$</span>
-                <span>recherche --type=stage --domaine="sécurité réseau" --durée=1mois</span>
+      {/* Learning */}
+      <Section id="learning" label="04. roadmap" title="En cours d'apprentissage">
+        <div className="grid md:grid-cols-3 gap-5">
+          {[
+            { name: "Pentesting", desc: "Méthodologies offensives & exploitation" },
+            { name: "SOC", desc: "Détection, corrélation, réponse à incident" },
+            { name: "Sécurité avancée", desc: "Threat hunting & forensics" },
+          ].map((l) => (
+            <div key={l.name} className="card-glow rounded-lg p-6">
+              <div className="flex items-center gap-3 mb-3">
+                <Wifi className="h-5 w-5 text-primary animate-pulse-glow" />
+                <div className="font-semibold">{l.name}</div>
               </div>
+              <div className="text-sm text-muted-foreground">{l.desc}</div>
             </div>
-            <p className="text-muted-foreground leading-relaxed">
-              Je recherche un <span className="text-primary font-medium">stage d'1 mois en sécurité réseau</span> pour mettre en pratique mes compétences sur une infrastructure réelle : audit, hardening, analyse d'incidents.
-            </p>
-          </div>
-
-          <div className="card-glow rounded-lg p-7">
-            <div className="flex items-center gap-3 mb-4">
-              <BookOpen className="h-5 w-5 text-primary" />
-              <h3 className="text-lg font-semibold">En cours d'apprentissage</h3>
-            </div>
-            <ul className="space-y-3">
-              {[
-                { name: "Pentesting", desc: "Méthodologies offensives & exploitation" },
-                { name: "SOC", desc: "Détection, corrélation, réponse à incident" },
-                { name: "Sécurité avancée", desc: "Threat hunting & forensics" },
-              ].map((l) => (
-                <li key={l.name} className="flex items-start gap-3 p-3 rounded-md bg-secondary/50 border border-border">
-                  <Wifi className="h-4 w-4 text-primary mt-1 animate-pulse-glow" />
-                  <div>
-                    <div className="font-medium">{l.name}</div>
-                    <div className="text-sm text-muted-foreground">{l.desc}</div>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </div>
+          ))}
         </div>
       </Section>
 
