@@ -67,7 +67,7 @@ export const fr: Content = {
   experience: {
     title: "Expérience professionnelle",
     company: "Tunisie Telecom",
-    duration: "6 mois",
+    duration: "Stagiaire, de février à juin 2026",
     project:
       "Conception et développement d’une plateforme intelligente d’analyse, de corrélation et de remédiation des menaces de sécurité basée sur l’intelligence artificielle.",
     worksTitle: "Travaux réalisés",

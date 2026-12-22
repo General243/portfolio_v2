@@ -67,7 +67,7 @@ export const en: Content = {
   experience: {
     title: "Professional experience",
     company: "Tunisie Telecom",
-    duration: "6 months",
+    duration: "Intern, February to June 2026",
     project:
       "Design and development of an intelligent, AI-based platform for analysing, correlating and remediating security threats.",
     worksTitle: "Work carried out",

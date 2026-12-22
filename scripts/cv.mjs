@@ -22,7 +22,7 @@ const cvs = {
       "Diplômé d’un Master professionnel en Communication Embarquée et Sécurité des Réseaux, spécialisé dans l’analyse, la sécurisation et la supervision des infrastructures informatiques. Je développe des solutions pour l’analyse des menaces, la détection des incidents et l’automatisation des opérations de sécurité.",
     ],
     experience: "Expérience professionnelle",
-    job: ["Tunisie Telecom", "6 mois"],
+    job: ["Stagiaire, Tunisie Telecom", "Février à juin 2026"],
     jobText:
       "Conception et développement d’une plateforme intelligente d’analyse, de corrélation et de remédiation des menaces de sécurité basée sur l’intelligence artificielle.",
     jobItems: [
@@ -64,7 +64,7 @@ const cvs = {
       "Holder of a professional Master’s degree in Embedded Communication and Network Security, specialised in analysing, securing and monitoring IT infrastructure. I build solutions for threat analysis, incident detection and the automation of security operations.",
     ],
     experience: "Professional experience",
-    job: ["Tunisie Telecom", "6 months"],
+    job: ["Intern, Tunisie Telecom", "February to June 2026"],
     jobText:
       "Design and development of an intelligent, AI-based platform for analysing, correlating and remediating security threats.",
     jobItems: [
