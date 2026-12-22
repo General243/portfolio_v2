@@ -1,0 +1,353 @@
+import type { Content } from "./types";
+
+export const en: Content = {
+  seo: {
+    title: "Bitulu Beni | Network Security and Cybersecurity, Tunis",
+    description:
+      "Portfolio of Bitulu Beni, Network Security Engineer and Cybersecurity Analyst in Tunis: threat correlation, SOC monitoring, secure network infrastructure and security automation.",
+    ogAlt: "Bitulu Beni, Network Security Engineer and Cybersecurity Analyst, with a diagram of a segmented enterprise network",
+  },
+  ui: {
+    skipToContent: "Skip to content",
+    mainNav: "Main navigation",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
+    menuTitle: "Menu",
+    menuDescription: "Portfolio sections",
+    language: "Language",
+    homeLink: "Bitulu Beni, home",
+    downloadCv: "Download my CV",
+    cvPending: "CV available soon",
+    viewProjects: "View my projects",
+    linkedinPending: "LinkedIn: link coming soon",
+    email: "Email",
+    phone: "Phone",
+    newTab: "(new tab)",
+  },
+  nav: {
+    profil: "Profile",
+    experience: "Experience",
+    projets: "Projects",
+    competences: "Skills",
+    certifications: "Certifications",
+    contact: "Contact",
+  },
+  hero: {
+    intro:
+      "I hold a professional Master’s degree in Embedded Communication and Network Security, awarded with highest honours, and I specialise in analysing, securing and monitoring IT infrastructure.",
+    location: "Tunis, Tunisia",
+    topologyCaption: "Simplified diagram of my secure enterprise infrastructure project",
+    topologyAlt:
+      "Network diagram: the Internet connects to an ASA firewall, which protects a DMZ and two redundant core switches running HSRP. Three access switches each serve one VLAN per floor.",
+    topology: {
+      internet: "Internet",
+      firewall: "ASA firewall",
+      dmz: "DMZ",
+      core: "Core",
+      access: "Access",
+      floors: ["Floor 1 VLAN", "Floor 2 VLAN", "Floor 3 VLAN"],
+    },
+  },
+  profile: {
+    title: "Profile",
+    paragraphs: [
+      "I build technical solutions for cybersecurity, threat analysis, incident detection and the automation of security operations.",
+      "My goal is to help protect information systems and strengthen the security of network infrastructure.",
+    ],
+    educationTitle: "Education",
+    education: [
+      {
+        degree: "Professional Master’s degree in Embedded Communication and Network Security",
+        period: "2024-2026",
+        detail: "Awarded with highest honours (mention très bien)",
+      },
+      { degree: "Bachelor’s degree in Business Intelligence", period: "2020-2023" },
+    ],
+    languages: "Languages: French, Lingala",
+  },
+  experience: {
+    title: "Professional experience",
+    company: "Tunisie Telecom",
+    duration: "6 months",
+    project:
+      "Design and development of an intelligent, AI-based platform for analysing, correlating and remediating security threats.",
+    worksTitle: "Work carried out",
+    works: [
+      { name: "Architecture", detail: "Designed the platform architecture." },
+      { name: "Correlation", detail: "Analysed and correlated security events." },
+      { name: "Scoring", detail: "Assigned a score to threats." },
+      { name: "Alerts and incidents", detail: "Managed alerts and incidents." },
+      { name: "Monitoring", detail: "Built a monitoring dashboard." },
+      { name: "AI models", detail: "Explored Machine Learning and Deep Learning models." },
+    ],
+    note: "The work on AI models was exploratory.",
+    link: "View project details",
+  },
+  projectsSection: {
+    title: "Technical projects",
+    intro: "Detection, infrastructure, auditing and hardening: each page sets out the problem, the architecture and what was actually built.",
+    view: "View project",
+    othersTitle: "Other work",
+    othersIntro: "My web and software development projects.",
+  },
+  status: {
+    done: "Completed",
+    "in-progress": "In progress",
+    experimental: "Experimental",
+    unknown: "Status to be confirmed",
+  },
+  projectPage: {
+    back: "All projects",
+    status: "Status",
+    problem: "Problem",
+    objectives: "Objectives",
+    architecture: "Technical architecture",
+    technologies: "Technologies",
+    features: "Features built",
+    scope: "Project scope",
+    source: "Source code",
+    viewSource: "View the GitHub repository",
+    viewLive: "Visit the live site",
+    noSource: "The code for this project is not public.",
+    screenshots: "Screenshots",
+    noScreenshots: "Reserved space: screenshots of this project will be added here.",
+    next: "Next project",
+  },
+  projects: {
+    threatPlatform: {
+      title: "Intelligent threat analysis and correlation platform",
+      category: "SOC and artificial intelligence",
+      summary:
+        "A platform that links security events, assesses threats and tracks alerts through to incidents. Carried out at Tunisie Telecom.",
+      problem:
+        "A security event says little on its own. Without correlation or priorities, analysts sort alerts instead of dealing with the threats that matter.",
+      objectives: [
+        "Analyse and link security events from several sources.",
+        "Rank threats using a score.",
+        "Track alerts and incidents through to remediation.",
+        "Study what Machine Learning and Deep Learning can bring to detection.",
+      ],
+      architecture: [
+        { name: "Events", role: "Entry point for the security events to analyse." },
+        { name: "Correlation", role: "Links related events together." },
+        { name: "Scoring", role: "Assesses the threat level." },
+        { name: "Alerts and incidents", role: "Followed up and handled by the analyst." },
+        { name: "Dashboard", role: "Monitoring view of the whole platform." },
+      ],
+      features: [
+        "Security event analysis and correlation",
+        "Threat scoring",
+        "Alert management",
+        "Incident management",
+        "Monitoring dashboard",
+      ],
+      note: "Machine Learning and Deep Learning models were explored on an experimental basis. This page claims neither measured results nor production deployment.",
+    },
+    secureNet: {
+      title: "SecureNet Lab",
+      category: "Network monitoring and protection",
+      summary: "An Ubuntu environment that monitors SSH login attempts and automatically blocks suspicious behaviour.",
+      problem:
+        "A reachable SSH service attracts repeated login attempts. Spotting and blocking them by hand is too slow.",
+      objectives: ["Monitor SSH login attempts.", "Identify suspicious behaviour.", "Automate blocking."],
+      architecture: [
+        { name: "Ubuntu", role: "Host system being monitored and protected." },
+        { name: "Flask", role: "Web application of the environment." },
+        { name: "Nmap", role: "Network scanning." },
+        { name: "UFW", role: "Firewall used to protect the host." },
+      ],
+      features: ["Monitoring of SSH login attempts", "Automated blocking of suspicious behaviour"],
+    },
+    netlab: {
+      title: "NETLAB ACADEMY",
+      category: "Network training",
+      summary:
+        "An online platform for learning networking and cybersecurity in French, from the very basics up to CCNA level, with guided labs.",
+      problem:
+        "Networking is hard to learn from theory alone. Each concept needs to be tied to a real troubleshooting situation.",
+      objectives: [
+        "Make networking accessible in French, starting at beginner level.",
+        "Pair lessons with guided labs.",
+        "Assess what has been learned and track progress.",
+      ],
+      architecture: [
+        { name: "Web application", role: "Next.js and React, in TypeScript, with Tailwind CSS." },
+        { name: "Data", role: "PostgreSQL with Prisma, and input validation with Zod." },
+        { name: "Assessments", role: "Quizzes, tests and exams marked on the server." },
+        { name: "Certificates", role: "PDFs generated by the platform, verifiable by QR code." },
+        { name: "Hosting", role: "Vercel." },
+      ],
+      features: [
+        "Illustrated, interactive lessons built around troubleshooting cases",
+        "Guided labs",
+        "Quizzes, module tests and level exams",
+        "Progress tracking",
+        "PDF certificates verifiable by QR code",
+      ],
+      note: "Certificates are issued by the platform itself. They do not replace an official certification such as the CCNA.",
+    },
+    enterpriseNetwork: {
+      title: "Secure enterprise network infrastructure",
+      category: "Network architecture",
+      summary:
+        "A three-floor enterprise architecture, segmented, redundant and protected by an ASA firewall, designed in Cisco Packet Tracer.",
+      problem:
+        "On a flat network an incident can spread from one department to the next, and a single failure can cut off the whole company.",
+      objectives: [
+        "Isolate floors and control the traffic between them.",
+        "Keep the service running when a device or link fails.",
+        "Separate exposed services from the internal network.",
+      ],
+      architecture: [
+        { name: "Segmentation", role: "One VLAN per floor, with ACLs to filter traffic." },
+        { name: "Routing", role: "OSPF to exchange internal routes." },
+        { name: "Redundancy", role: "HSRP for the gateway, EtherChannel for links, STP to prevent loops." },
+        { name: "Perimeter", role: "ASA firewall and DMZ between the Internet and the internal network." },
+      ],
+      features: [
+        "VLAN segmentation by floor",
+        "Core, distribution and access architecture",
+        "Isolation policies between VLANs",
+        "Addressing plan and redundancy",
+      ],
+      note: "Network designed and simulated in Cisco Packet Tracer.",
+    },
+    networkAudit: {
+      title: "Network audit with Nmap and Wireshark",
+      category: "Security audit",
+      summary: "Mapping a network, identifying exposed services and analysing captured traffic.",
+      problem: "You cannot protect what you do not know about: a forgotten but reachable service becomes a way in.",
+      objectives: [
+        "List the active hosts on the network.",
+        "Identify exposed ports and services.",
+        "Examine traffic to spot suspicious exchanges.",
+      ],
+      architecture: [
+        { name: "Discovery", role: "Nmap finds the active hosts." },
+        { name: "Scan", role: "A TCP SYN scan lists open ports, including 22, 80 and 443." },
+        { name: "Capture", role: "Wireshark records and decodes traffic." },
+        { name: "Mapping", role: "The results describe the attack surface." },
+      ],
+      features: [
+        "TCP SYN scan and active host identification",
+        "Listing of critical ports",
+        "Capture and analysis of suspicious traffic",
+        "Attack surface mapping",
+      ],
+    },
+    openvas: {
+      title: "Vulnerability analysis with OpenVAS",
+      category: "Vulnerability management",
+      summary: "Full scan of a target machine, review of the CVEs found and prioritised recommendations.",
+      problem: "A scan produces a long list of flaws. Without ranking, there is no telling which one to fix first.",
+      objectives: [
+        "Identify the vulnerabilities of a target system.",
+        "Assess their severity.",
+        "Produce a usable remediation report.",
+      ],
+      architecture: [
+        { name: "Scanner", role: "OpenVAS (Greenbone), installed and configured." },
+        { name: "Target", role: "Machine put through a full scan." },
+        { name: "Analysis", role: "Detected CVEs, assessed with their CVSS score." },
+        { name: "Report", role: "Recommendations ranked by priority." },
+      ],
+      features: [
+        "OpenVAS installation and configuration",
+        "Full scan of a target machine",
+        "Analysis of CVEs and their CVSS score",
+        "Remediation recommendations ranked by priority",
+      ],
+    },
+    hardening: {
+      title: "Linux hardening with UFW",
+      category: "System hardening",
+      summary: "Securing an Ubuntu server on one simple principle: block everything except what is needed.",
+      problem: "Every port left open without a reason widens a server’s attack surface.",
+      objectives: ["Apply a deny-by-default policy.", "Allow administration access only.", "Check that the rules hold."],
+      architecture: [
+        { name: "Server", role: "Ubuntu, administered over SSH." },
+        { name: "Firewall", role: "UFW, denying by default." },
+        { name: "Exception", role: "Only the SSH port is allowed." },
+      ],
+      features: [
+        "UFW rules allowing SSH only",
+        "All other ports blocked by default",
+        "Local penetration tests to validate the configuration",
+      ],
+    },
+  },
+  others: {
+    jalon: {
+      title: "Jalon Academy",
+      category: "Project management training",
+      features: ["70 lessons across 8 levels", "Interactive workshops", "Quizzes and mock exams", "Verifiable PDF certificates"],
+    },
+    ecommerce: {
+      title: "Django online store",
+      category: "Web development",
+      features: ["Catalogue by category", "Cart", "Orders"],
+    },
+    multiRole: {
+      title: "Django multi-role platform",
+      category: "Web application",
+      features: ["Admin, agent, client and decision-maker roles", "Transaction management", "Business dashboard"],
+    },
+    mernApi: {
+      title: "Posts API (MERN)",
+      category: "REST API",
+      features: ["Sign-up and login", "User management", "Post management"],
+    },
+    clinic: {
+      title: "Java clinic management",
+      category: "Desktop application",
+      features: ["Patient management", "Persistence with JDBC", "Desktop interface"],
+    },
+  },
+  skills: {
+    title: "Technical skills",
+    intro: "Tools and concepts I have put into practice, with the projects where you can see them.",
+    appliedIn: "Applied in",
+    groups: {
+      networks: { name: "Networking", items: ["TCP/IP", "VLAN", "Routing", "OSPF", "HSRP", "STP", "Network segmentation"] },
+      security: { name: "Cybersecurity", items: ["Nmap", "Wireshark", "OpenVAS", "ACL", "Firewalls", "Hardening"] },
+      soc: {
+        name: "SOC / Blue Team",
+        items: ["Log analysis", "Detection", "Event correlation", "Alert and incident management"],
+      },
+      systems: { name: "Systems", items: ["Ubuntu", "Debian", "Windows"] },
+      automation: { name: "Automation", items: ["Python", "Bash"] },
+      infrastructure: { name: "Infrastructure", items: ["Docker", "VMware"] },
+      development: { name: "Development", items: ["Flask", "Django", "React", "Node.js"] },
+      databases: { name: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB"] },
+    },
+  },
+  certifications: {
+    title: "Certifications",
+    issuedBy: "Issued by",
+    verify: "View credential",
+    pending: "Credential coming soon",
+  },
+  learning: {
+    title: "Continuous learning",
+    intro: "I am currently deepening these areas. They are not yet part of the skills listed above.",
+    topics: [
+      { name: "SOC Operations", detail: "Organisation and procedures of a security operations centre." },
+      { name: "Threat Hunting", detail: "Proactive search for undetected threats." },
+      { name: "Digital Forensics", detail: "Collection and analysis of digital evidence." },
+      { name: "Pentesting", detail: "Penetration testing methodologies." },
+      { name: "Infrastructure security", detail: "Protection of networks, systems and services." },
+      { name: "Agentic Engineering applied to cybersecurity", detail: "AI agents supporting security operations." },
+    ],
+  },
+  contact: {
+    title: "Contact",
+    text: "I am available to discuss roles as:",
+    roles: ["SOC Analyst L1", "Cybersecurity Analyst", "Network Security Engineer"],
+    availability: "Based in Tunis, open to remote work.",
+  },
+  notFound: {
+    title: "This page does not exist",
+    text: "The address may be wrong, or the page may have moved.",
+    link: "Back to home",
+  },
+};

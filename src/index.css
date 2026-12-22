@@ -4,118 +4,169 @@
 
 @layer base {
   :root {
-    --background: 222 47% 5%;
-    --foreground: 160 20% 92%;
+    --background: 215 51% 11%;
+    --foreground: 212 48% 94%;
 
-    --card: 222 40% 7%;
-    --card-foreground: 160 20% 92%;
+    --card: 215 48% 14%;
+    --card-foreground: 212 48% 94%;
 
-    --popover: 222 40% 7%;
-    --popover-foreground: 160 20% 92%;
+    --popover: 215 48% 14%;
+    --popover-foreground: 212 48% 94%;
 
-    --primary: 152 90% 50%;
-    --primary-foreground: 222 47% 5%;
+    --primary: 156 65% 54%;
+    --primary-foreground: 215 60% 9%;
 
-    --secondary: 217 33% 12%;
-    --secondary-foreground: 160 20% 92%;
+    --secondary: 215 40% 19%;
+    --secondary-foreground: 212 48% 94%;
 
-    --muted: 217 33% 12%;
-    --muted-foreground: 215 20% 60%;
+    --muted: 215 40% 19%;
+    --muted-foreground: 213 26% 72%;
 
-    --accent: 180 90% 50%;
-    --accent-foreground: 222 47% 5%;
+    --accent: 207 100% 74%;
+    --accent-foreground: 215 60% 9%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 6 90% 68%;
+    --destructive-foreground: 215 60% 9%;
 
-    --border: 152 50% 15%;
-    --input: 217 33% 14%;
-    --ring: 152 90% 50%;
+    --border: 215 34% 27%;
+    --input: 215 30% 38%;
+    --ring: 207 100% 74%;
 
     --radius: 0.5rem;
 
-    --terminal: 152 90% 50%;
-    --warning: 38 95% 55%;
-    --info: 200 95% 60%;
-
-    --gradient-primary: linear-gradient(135deg, hsl(152 90% 50% / 0.15), hsl(180 90% 50% / 0.05));
-    --gradient-glow: radial-gradient(circle at 50% 0%, hsl(152 90% 50% / 0.15), transparent 60%);
-    --shadow-glow: 0 0 40px hsl(152 90% 50% / 0.25);
-    --shadow-card: 0 4px 24px hsl(222 50% 2% / 0.5);
+    --warning: 40 87% 62%;
+    --info: 207 100% 74%;
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
-  html { scroll-behavior: smooth; }
-  body {
-    @apply bg-background text-foreground font-sans antialiased;
-    font-feature-settings: "ss01", "cv11";
-    background-image:
-      radial-gradient(circle at 20% 0%, hsl(152 90% 50% / 0.08), transparent 40%),
-      radial-gradient(circle at 80% 50%, hsl(180 90% 50% / 0.05), transparent 40%);
-    background-attachment: fixed;
+  html {
+    scroll-behavior: smooth;
   }
-  ::selection { background: hsl(var(--primary) / 0.3); }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: hsl(var(--primary) / 0.3);
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
 }
 
 @layer components {
-  .font-mono { font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace; }
-
-  .grid-bg {
-    background-image:
-      linear-gradient(hsl(var(--primary) / 0.07) 1px, transparent 1px),
-      linear-gradient(90deg, hsl(var(--primary) / 0.07) 1px, transparent 1px);
-    background-size: 40px 40px;
-    mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+  .hero-title {
+    font-size: clamp(2.75rem, 1.6rem + 4.6vw, 5rem);
+    font-stretch: 118%;
+    @apply font-bold leading-[1] tracking-tight;
   }
-
-  .glow-text {
-    text-shadow: 0 0 24px hsl(var(--primary) / 0.5);
+  .project-title {
+    font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+    font-stretch: 112%;
+    @apply font-bold leading-[1.08] tracking-tight;
   }
-
-  .terminal-cursor::after {
-    content: '▊';
-    @apply text-primary ml-1;
-    animation: blink 1s step-end infinite;
-  }
-
-  .card-glow {
-    @apply relative overflow-hidden border border-border bg-card transition-all duration-300;
-  }
-  .card-glow:hover {
-    @apply border-primary/50;
-    box-shadow: var(--shadow-glow);
-  }
-  .card-glow::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: var(--gradient-primary);
-    opacity: 0;
-    transition: opacity .3s;
-    pointer-events: none;
-  }
-  .card-glow:hover::before { opacity: 1; }
-
   .section-title {
-    @apply text-3xl md:text-4xl font-bold tracking-tight;
+    font-stretch: 112%;
+    @apply text-3xl font-bold leading-tight tracking-tight;
   }
-  .mono-label {
-    @apply font-mono text-xs uppercase tracking-widest text-primary;
+
+  .timeline-item {
+    @apply relative;
+  }
+  .timeline-item::before {
+    content: "";
+    left: calc(-1.5rem - 5.5px);
+    @apply absolute top-1.5 h-2.5 w-2.5 rounded-full bg-primary;
+  }
+
+  /* Schéma réseau de l'accueil */
+  .topo-link {
+    fill: none;
+    stroke: hsl(var(--input));
+    stroke-width: 2;
+  }
+  .topo-node {
+    fill: hsl(var(--card));
+    stroke: hsl(var(--input));
+    stroke-width: 1.5;
+  }
+  .topo-firewall {
+    fill: hsl(156 40% 18%);
+    stroke: hsl(var(--primary));
+    stroke-width: 2;
+  }
+  .topo-dmz {
+    fill: hsl(40 35% 18%);
+    stroke: hsl(var(--warning));
+    stroke-width: 1.5;
+  }
+  .topo-label {
+    fill: hsl(var(--foreground));
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .topo-note {
+    fill: hsl(var(--muted-foreground));
+    font-size: 14px;
+  }
+  .topo-packet {
+    opacity: 0;
+  }
+  .topo-allowed {
+    fill: hsl(var(--primary));
+    offset-path: path("M92 370L160 250L260 130L260 40");
+  }
+  .topo-denied {
+    fill: hsl(var(--destructive));
+    offset-path: path("M260 40L260 104");
   }
 }
 
-@keyframes blink { 0%,50% { opacity: 1; } 50.01%,100% { opacity: 0; } }
-@keyframes scan {
-  0% { transform: translateY(-100%); }
-  100% { transform: translateY(100vh); }
+@media (prefers-reduced-motion: no-preference) {
+  .topo-allowed {
+    animation: packet 2.2s 0.6s ease-in-out both;
+  }
+  .topo-denied {
+    animation: packet 1.1s 3s ease-out both;
+  }
 }
-.scanline {
-  position: absolute; left: 0; right: 0; height: 80px;
-  background: linear-gradient(to bottom, transparent, hsl(var(--primary) / 0.08), transparent);
-  animation: scan 8s linear infinite;
-  pointer-events: none;
+
+@keyframes packet {
+  0% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  10%,
+  85% {
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
