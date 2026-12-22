@@ -47,7 +47,7 @@ export interface Content {
     title: string;
     paragraphs: string[];
     educationTitle: string;
-    education: { degree: string; period: string; detail?: string }[];
+    education: { degree: string; period: string }[];
     languages: string;
   };
   experience: {

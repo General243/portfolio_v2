@@ -34,7 +34,7 @@ export const fr: Content = {
   },
   hero: {
     intro:
-      "Diplômé d’un Master professionnel en Communication Embarquée et Sécurité des Réseaux, avec mention très bien, je suis spécialisé dans l’analyse, la sécurisation et la supervision des infrastructures informatiques.",
+      "Diplômé d’un Master professionnel en Communication Embarquée et Sécurité des Réseaux, je suis spécialisé dans l’analyse, la sécurisation et la supervision des infrastructures informatiques.",
     location: "Tunis, Tunisie",
     topologyCaption: "Schéma de principe de mon projet d’infrastructure d’entreprise sécurisée",
     topologyAlt:
@@ -59,7 +59,6 @@ export const fr: Content = {
       {
         degree: "Master professionnel en Communication Embarquée et Sécurité des Réseaux",
         period: "2024-2026",
-        detail: "Mention très bien",
       },
       { degree: "Licence en Business Intelligence", period: "2020-2023" },
     ],

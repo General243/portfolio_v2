@@ -22,7 +22,6 @@ export const Profile = () => {
               <li key={item.degree} className="timeline-item">
                 <p className="text-muted-foreground">{item.period}</p>
                 <p className="mt-1 font-medium leading-snug">{item.degree}</p>
-                {item.detail && <p className="mt-1 text-primary">{item.detail}</p>}
               </li>
             ))}
           </ol>

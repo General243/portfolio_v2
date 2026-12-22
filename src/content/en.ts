@@ -34,7 +34,7 @@ export const en: Content = {
   },
   hero: {
     intro:
-      "I hold a professional Master’s degree in Embedded Communication and Network Security, awarded with highest honours, and I specialise in analysing, securing and monitoring IT infrastructure.",
+      "I hold a professional Master’s degree in Embedded Communication and Network Security, and I specialise in analysing, securing and monitoring IT infrastructure.",
     location: "Tunis, Tunisia",
     topologyCaption: "Simplified diagram of my secure enterprise infrastructure project",
     topologyAlt:
@@ -59,7 +59,6 @@ export const en: Content = {
       {
         degree: "Professional Master’s degree in Embedded Communication and Network Security",
         period: "2024-2026",
-        detail: "Awarded with highest honours (mention très bien)",
       },
       { degree: "Bachelor’s degree in Business Intelligence", period: "2020-2023" },
     ],
