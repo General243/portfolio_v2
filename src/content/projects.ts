@@ -109,14 +109,13 @@ export const otherProjects: Record<OtherId, { stack: string[]; repo: string | nu
   mernApi: { stack: ["Node.js", "Express", "MongoDB", "JWT"], repo: null },
 };
 
-export const certificationIds = ["cisco", "ciscoIot", "ibm"] as const;
+export const certificationIds = ["cisco", "ciscoIot"] as const;
 export type CertificationId = (typeof certificationIds)[number];
 
 export const certifications: Record<
   CertificationId,
   { name: string; issuer: string; credentialUrl: string | null }
 > = {
-  ibm: { name: "IBM Cybersecurity Fundamentals", issuer: "IBM", credentialUrl: null }, // À COMPLÉTER
   cisco: {
     name: "Cisco Introduction to Cybersecurity",
     issuer: "Cisco",

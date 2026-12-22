@@ -7,7 +7,7 @@ export const Certifications = () => {
   const { t } = useContent();
   return (
     <Section id="certifications" title={t.certifications.title}>
-      <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+      <ul className="grid gap-5 sm:grid-cols-2">
         {certificationIds.map((id) => {
           const { name, issuer, credentialUrl } = certifications[id];
           return (

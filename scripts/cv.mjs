@@ -53,7 +53,7 @@ const cvs = {
       ["Master professionnel en Communication Embarquée et Sécurité des Réseaux", "2024-2026"],
       ["Licence en Business Intelligence", "2020-2023"],
     ],
-    certs: ["Certifications", "Cisco Introduction to Cybersecurity", "Cisco Introduction to IoT", "IBM Cybersecurity Fundamentals"],
+    certs: ["Certifications", "Cisco Introduction to Cybersecurity", "Cisco Introduction to IoT"],
     langs: ["Langues", "Français, lingala, anglais (élémentaire)"],
   },
   en: {
@@ -95,7 +95,7 @@ const cvs = {
       ["Professional Master’s degree in Embedded Communication and Network Security", "2024-2026"],
       ["Bachelor’s degree in Business Intelligence", "2020-2023"],
     ],
-    certs: ["Certifications", "Cisco Introduction to Cybersecurity", "Cisco Introduction to IoT", "IBM Cybersecurity Fundamentals"],
+    certs: ["Certifications", "Cisco Introduction to Cybersecurity", "Cisco Introduction to IoT"],
     langs: ["Languages", "French, Lingala, English (elementary)"],
   },
 };
