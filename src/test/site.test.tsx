@@ -69,6 +69,10 @@ describe("liens", () => {
         continue;
       }
       const [target, hash] = href.split("#");
+      if (/\.pdf$/.test(target)) {
+        expect(existsSync(`public${target}`), href).toBe(true);
+        continue;
+      }
       expect(allPaths()).toContain(target);
       if (hash) {
         if (!home.hasChildNodes()) {

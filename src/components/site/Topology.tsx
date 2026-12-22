@@ -9,7 +9,6 @@ const Node = ({ x, y, w = 116, label, tone }: { x: number; y: number; w?: number
   </g>
 );
 
-const floorsX = [92, 260, 428];
 const coresX = [160, 360];
 
 /**
@@ -25,15 +24,10 @@ export const Topology = () => {
       <svg viewBox="0 0 520 470" role="img" aria-label={topologyAlt} className="h-auto w-full">
         <g className="topo-link">
           <path d="M260 40V130M260 130H430M260 130L160 250M260 130L360 250" />
-          <path d="M160 245H360M160 255H360" />
-          {floorsX.map((x) => (
-            <path key={x} d={`M160 250L${x} 370`} />
-          ))}
+          <path d="M160 250H360M160 250V370M160 250L360 370" />
         </g>
         <g className="topo-link" strokeDasharray="5 5">
-          {floorsX.map((x) => (
-            <path key={x} d={`M360 250L${x} 370`} />
-          ))}
+          <path d="M360 250V370M360 250L160 370" />
         </g>
 
         <circle r="6" className="topo-packet topo-allowed" />
@@ -45,17 +39,17 @@ export const Topology = () => {
         {coresX.map((x, i) => (
           <Node key={x} x={x} y={250} w={104} label={`${topology.core} ${i + 1}`} />
         ))}
-        <text x={260} y={234} textAnchor="middle" className="topo-note">
-          EtherChannel
+        <text x={260} y={240} textAnchor="middle" className="topo-note">
+          OSPF
         </text>
-        <text x={260} y={276} textAnchor="middle" className="topo-note">
+        <text x={260} y={270} textAnchor="middle" className="topo-note">
           HSRP
         </text>
-        {floorsX.map((x, i) => (
+        {coresX.map((x, i) => (
           <g key={x}>
             <Node x={x} y={370} w={104} label={`${topology.access} ${i + 1}`} />
             <text x={x} y={416} textAnchor="middle" className="topo-note">
-              {topology.floors[i]}
+              {topology.zones[i]}
             </text>
           </g>
         ))}

@@ -26,7 +26,6 @@ export const projectIds = [
   "threatPlatform",
   "secureNet",
   "netlab",
-  "enterpriseNetwork",
   "networkAudit",
   "openvas",
   "hardening",
@@ -36,15 +35,15 @@ export type ProjectId = (typeof projectIds)[number];
 export const projects: Record<ProjectId, ProjectMeta> = {
   threatPlatform: {
     slug: "plateforme-analyse-menaces-ia",
-    status: "in-progress",
-    stack: ["Python", "PostgreSQL", "Machine Learning", "Deep Learning"],
+    status: "done",
+    stack: ["Python", "Streamlit", "pandas", "scikit-learn", "XGBoost", "Plotly"],
     repo: null,
     screenshots: [],
   },
   secureNet: {
     slug: "securenet-lab",
     status: "done",
-    stack: ["Ubuntu", "Flask", "Nmap", "UFW", "SSH"],
+    stack: ["Cisco Packet Tracer", "VLAN", "OSPF", "HSRP", "Rapid-PVST+", "ACL", "ASA 5505", "DMZ", "NAT/PAT", "DHCP Snooping"],
     repo: null,
     screenshots: [],
   },
@@ -65,13 +64,6 @@ export const projects: Record<ProjectId, ProjectMeta> = {
         },
       },
     ],
-  },
-  enterpriseNetwork: {
-    slug: "infrastructure-reseau-entreprise",
-    status: "in-progress",
-    stack: ["Cisco Packet Tracer", "VLAN", "OSPF", "HSRP", "EtherChannel", "STP", "ACL", "DMZ", "ASA"],
-    repo: null,
-    screenshots: [],
   },
   networkAudit: {
     slug: "audit-reseau-nmap-wireshark",
@@ -99,7 +91,7 @@ export const projects: Record<ProjectId, ProjectMeta> = {
 export const projectIdFromSlug = (slug: string | undefined): ProjectId | undefined =>
   projectIds.find((id) => projects[id].slug === slug);
 
-export const otherIds = ["jalon", "ecommerce", "multiRole", "mernApi", "clinic"] as const;
+export const otherIds = ["jalon", "ecommerce", "multiRole", "mernApi"] as const;
 export type OtherId = (typeof otherIds)[number];
 
 /**
@@ -115,10 +107,9 @@ export const otherProjects: Record<OtherId, { stack: string[]; repo: string | nu
   ecommerce: { stack: ["Django", "SQLite"], repo: null },
   multiRole: { stack: ["Django", "PostgreSQL"], repo: null },
   mernApi: { stack: ["Node.js", "Express", "MongoDB", "JWT"], repo: null },
-  clinic: { stack: ["Java", "JDBC", "MySQL"], repo: null },
 };
 
-export const certificationIds = ["ibm", "cisco"] as const;
+export const certificationIds = ["cisco", "ciscoIot", "ibm"] as const;
 export type CertificationId = (typeof certificationIds)[number];
 
 export const certifications: Record<
@@ -126,7 +117,16 @@ export const certifications: Record<
   { name: string; issuer: string; credentialUrl: string | null }
 > = {
   ibm: { name: "IBM Cybersecurity Fundamentals", issuer: "IBM", credentialUrl: null }, // À COMPLÉTER
-  cisco: { name: "Cisco Introduction to Cybersecurity", issuer: "Cisco", credentialUrl: null }, // À COMPLÉTER
+  cisco: {
+    name: "Cisco Introduction to Cybersecurity",
+    issuer: "Cisco",
+    credentialUrl: "https://www.credly.com/badges/29b36636-d90d-4d71-aa9b-8183adc8be7b/public_url",
+  },
+  ciscoIot: {
+    name: "Cisco Introduction to IoT",
+    issuer: "Cisco",
+    credentialUrl: "https://www.credly.com/badges/7d61e641-204b-4be3-bf02-200362f90fcf/public_url",
+  },
 };
 
 export const skillIds = [
@@ -143,12 +143,12 @@ export type SkillId = (typeof skillIds)[number];
 
 /** Projets où chaque famille de compétences a été appliquée. */
 export const skillProjects: Record<SkillId, ProjectId[]> = {
-  networks: ["enterpriseNetwork", "networkAudit"],
+  networks: ["secureNet", "networkAudit"],
   security: ["networkAudit", "openvas", "hardening"],
-  soc: ["threatPlatform", "secureNet"],
-  systems: ["secureNet", "hardening"],
-  automation: ["secureNet"],
+  soc: ["threatPlatform"],
+  systems: ["hardening"],
+  automation: ["threatPlatform"],
   infrastructure: [],
-  development: ["secureNet", "netlab"],
+  development: ["threatPlatform", "netlab"],
   databases: ["netlab"],
 };

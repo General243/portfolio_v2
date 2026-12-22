@@ -99,5 +99,6 @@ export interface TopologyText {
   dmz: string;
   core: string;
   access: string;
-  floors: [string, string, string];
+  /** Ce que dessert chacun des deux commutateurs d'accès. */
+  zones: [string, string];
 }

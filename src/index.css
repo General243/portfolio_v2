@@ -127,7 +127,7 @@
   }
   .topo-allowed {
     fill: hsl(var(--primary));
-    offset-path: path("M92 370L160 250L260 130L260 40");
+    offset-path: path("M160 370L160 250L260 130L260 40");
   }
   .topo-denied {
     fill: hsl(var(--destructive));

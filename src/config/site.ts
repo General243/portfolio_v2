@@ -23,9 +23,9 @@ export const site: SiteConfig = {
   email: "benbtl99@gmail.com",
   phone: { label: "+216 52 321 087", href: "tel:+21652321087" },
   github: "https://github.com/General243",
-  linkedin: null, // À COMPLÉTER, ex. "https://www.linkedin.com/in/votre-profil"
+  linkedin: "https://www.linkedin.com/in/bitulu-beni-40aa62200/",
   cv: {
-    fr: null, // À COMPLÉTER, ex. "/cv/bitulu-beni-cv-fr.pdf"
-    en: null, // À COMPLÉTER, ex. "/cv/bitulu-beni-cv-en.pdf"
+    fr: "/cv/bitulu-beni-cv-fr.pdf",
+    en: "/cv/bitulu-beni-cv-en.pdf",
   },
 };

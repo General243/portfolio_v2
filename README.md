@@ -25,7 +25,7 @@ npm run preview     # consulter dist/ en local
 
 Une valeur `null` affiche un emplacement provisoire à la place d'un lien.
 
-**Ajouter un CV :** déposer le PDF dans `public/cv/`, puis renseigner `cv.fr` et `cv.en`.
+**Modifier le CV :** changer les textes dans `scripts/cv.mjs`, puis lancer `node scripts/cv.mjs` (Edge ou Chrome requis).
 
 **Ajouter une capture :** déposer l'image (WebP de préférence) dans `public/projets/<slug>/`, puis l'ajouter à `screenshots` avec ses dimensions et sa description.
 
