@@ -143,6 +143,36 @@ export const en: Content = {
       ],
       note: "Prototype trained on simulated data. Firewall rules are suggested to the analyst, not applied automatically. This page claims neither measured results nor production deployment.",
     },
+    cybernexus: {
+      title: "Cybernexus",
+      category: "Detection and incident response",
+      summary:
+        "A local cybersecurity platform, in French and English. It receives logs from machines and the network, flags what looks suspicious, supports the investigation and only acts once approved.",
+      problem:
+        "The traces of an attack are scattered across machines and the network. They have to be brought together, sorted and acted on, without letting a program act on its own.",
+      objectives: [
+        "Bring together Windows and Linux logs and network data.",
+        "Flag suspicious activity and link related events.",
+        "Carry the investigation from alert to report.",
+        "Keep a human in the loop for every action.",
+      ],
+      architecture: [
+        { name: "Agent", role: "Program for Windows and Linux: logs, network and approved actions." },
+        { name: "API", role: "FastAPI, with a Valkey event queue and a worker that writes to the database." },
+        { name: "Data", role: "PostgreSQL, with an audit log protected against changes by the application." },
+        { name: "Interface", role: "Next.js and React, updated in real time over WebSocket." },
+        { name: "Deployment", role: "Docker Compose, local by default." },
+      ],
+      features: [
+        "Collection: agents, files, Syslog, network captures, NetFlow, Zeek and Suricata",
+        "Detection: built-in and Sigma rules, correlations, unusual behaviour and threat lists",
+        "Investigation: alerts, incidents, network inventory and PDF reports",
+        "Optional analysis by a local AI that cites its evidence",
+        "Response: block an address, disable an account or isolate a machine, after approval and with the option to undo",
+        "Automated tests of collection, detection and response",
+      ],
+      note: "Works locally and still in development. Trials were small in scale, on one Windows PC and Linux containers: detection has not yet been proven on the history of a real network, and isolating a machine remains to be tried on Windows. The code can be viewed, under a private licence.",
+    },
     secureNet: {
       title: "SecureNet Lab",
       category: "Network architecture",

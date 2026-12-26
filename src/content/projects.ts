@@ -24,6 +24,7 @@ export interface ProjectMeta {
 
 export const projectIds = [
   "threatPlatform",
+  "cybernexus",
   "secureNet",
   "netlab",
   "networkAudit",
@@ -38,6 +39,13 @@ export const projects: Record<ProjectId, ProjectMeta> = {
     status: "done",
     stack: ["Python", "Streamlit", "pandas", "scikit-learn", "XGBoost", "Plotly"],
     repo: null,
+    screenshots: [],
+  },
+  cybernexus: {
+    slug: "cybernexus",
+    status: "in-progress",
+    stack: ["Python", "FastAPI", "PostgreSQL", "Valkey", "Next.js", "React", "TypeScript", "Tailwind CSS", "Docker"],
+    repo: "https://github.com/General243/cybernexus",
     screenshots: [],
   },
   secureNet: {
@@ -144,10 +152,10 @@ export type SkillId = (typeof skillIds)[number];
 export const skillProjects: Record<SkillId, ProjectId[]> = {
   networks: ["secureNet", "networkAudit"],
   security: ["networkAudit", "openvas", "hardening"],
-  soc: ["threatPlatform"],
+  soc: ["threatPlatform", "cybernexus"],
   systems: ["hardening"],
-  automation: ["threatPlatform"],
-  infrastructure: [],
-  development: ["threatPlatform", "netlab"],
-  databases: ["netlab"],
+  automation: ["threatPlatform", "cybernexus"],
+  infrastructure: ["cybernexus"],
+  development: ["threatPlatform", "cybernexus", "netlab"],
+  databases: ["cybernexus", "netlab"],
 };

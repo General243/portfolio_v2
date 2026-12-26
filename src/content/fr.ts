@@ -143,6 +143,36 @@ export const fr: Content = {
       ],
       note: "Prototype entraîné sur des données simulées. Les règles de pare-feu sont proposées à l’analyste, pas appliquées automatiquement. Cette fiche ne revendique ni résultat chiffré, ni déploiement en production.",
     },
+    cybernexus: {
+      title: "Cybernexus",
+      category: "Détection et réponse aux incidents",
+      summary:
+        "Une plateforme de cybersécurité locale, en français et en anglais. Elle reçoit les journaux des machines et du réseau, signale ce qui paraît suspect, aide à mener l’enquête et n’agit qu’après approbation.",
+      problem:
+        "Les traces d’une attaque sont dispersées entre les machines et le réseau. Il faut les réunir, repérer ce qui compte et pouvoir réagir, sans laisser un programme agir seul.",
+      objectives: [
+        "Réunir les journaux Windows et Linux et les données du réseau.",
+        "Signaler les activités suspectes et relier les événements entre eux.",
+        "Mener l’enquête, de l’alerte au rapport.",
+        "Garder un humain dans la boucle pour chaque action.",
+      ],
+      architecture: [
+        { name: "Agent", role: "Programme pour Windows et Linux : journaux, réseau et actions approuvées." },
+        { name: "API", role: "FastAPI, avec une file d’événements Valkey et un worker qui écrit en base." },
+        { name: "Données", role: "PostgreSQL, avec un journal d’audit protégé contre les modifications de l’application." },
+        { name: "Interface", role: "Next.js et React, mise à jour en temps réel par WebSocket." },
+        { name: "Déploiement", role: "Docker Compose, en local par défaut." },
+      ],
+      features: [
+        "Collecte : agents, fichiers, Syslog, captures réseau, NetFlow, Zeek et Suricata",
+        "Détection : règles intégrées et Sigma, corrélations, comportements inhabituels et listes de menaces",
+        "Enquête : alertes, incidents, inventaire du réseau et rapports PDF",
+        "Analyse facultative par une IA locale, qui cite ses preuves",
+        "Réponse : bloquer une adresse, désactiver un compte ou isoler une machine, après approbation et avec annulation possible",
+        "Tests automatisés de la collecte, de la détection et de la réponse",
+      ],
+      note: "Fonctionnel en local et encore en développement. Les essais ont été faits à petite échelle, sur un PC Windows et des conteneurs Linux : la détection n’est pas encore éprouvée sur l’historique d’un vrai réseau, et l’isolement d’une machine reste à essayer sous Windows. Le code est consultable, sous licence privée.",
+    },
     secureNet: {
       title: "SecureNet Lab",
       category: "Architecture réseau",

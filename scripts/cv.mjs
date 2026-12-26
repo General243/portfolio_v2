@@ -33,6 +33,7 @@ const cvs = {
     ],
     projects: "Projets techniques",
     projectItems: [
+      ["Cybernexus", "Plateforme locale de détection et de réponse aux incidents, en cours de développement : collecte de journaux, règles Sigma, enquête et actions après approbation (Python, FastAPI, PostgreSQL, Next.js, Docker). github.com/General243/cybernexus"],
       ["SecureNet Lab", "Cœur redondant, VLAN, OSPF, HSRP, Rapid-PVST+, ACL, pare-feu ASA et DMZ, protection des ports (Cisco Packet Tracer)."],
       ["NETLAB ACADEMY", "Plateforme en ligne d’apprentissage des réseaux, avec labs guidés et examens (Next.js, PostgreSQL, Prisma). netlab-academy.vercel.app"],
       ["Audit réseau", "Scan TCP SYN, relevé des services exposés et analyse de trafic (Nmap, Wireshark)."],
@@ -75,6 +76,7 @@ const cvs = {
     ],
     projects: "Technical projects",
     projectItems: [
+      ["Cybernexus", "Local detection and incident response platform, in development: log collection, Sigma rules, investigation and actions after approval (Python, FastAPI, PostgreSQL, Next.js, Docker). github.com/General243/cybernexus"],
       ["SecureNet Lab", "Redundant core, VLAN, OSPF, HSRP, Rapid-PVST+, ACL, ASA firewall and DMZ, port protection (Cisco Packet Tracer)."],
       ["NETLAB ACADEMY", "Online platform for learning networking, with guided labs and exams (Next.js, PostgreSQL, Prisma). netlab-academy.vercel.app"],
       ["Network audit", "TCP SYN scan, listing of exposed services and traffic analysis (Nmap, Wireshark)."],
